@@ -11,4 +11,4 @@ mount -o remount,ro /
 exit
 ```
 
-- Done
+- Finally, restart the container
