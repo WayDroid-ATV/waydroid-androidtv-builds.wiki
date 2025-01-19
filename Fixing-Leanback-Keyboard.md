@@ -11,4 +11,4 @@ mount -o remount,ro /
 exit
 ```
 
-- Finally, restart the container
+- Finally, restart the container and see if it works
